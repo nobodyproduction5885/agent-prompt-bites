@@ -1,0 +1,7 @@
+# Pin the exact UTF-8/LF bytes used by benchmark SHA-256 manifests.
+# On Windows, core.autocrlf must not rewrite these inputs to CRLF.
+benchmarks/cases.v1.json text eol=lf
+benchmarks/fixtures.v1.json text eol=lf
+benchmarks/examples/*.json text eol=lf
+benchmarks/examples/*.jsonl text eol=lf
+benchmarks/examples/*.txt text eol=lf

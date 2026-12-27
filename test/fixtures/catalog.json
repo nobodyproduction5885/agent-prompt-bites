@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "fixture",
+  "version": "1.0.0",
+  "entries": [
+    {"id":"alpha","version":"1.0.0","status":"active","tokens":["a","alpha"],"description":"Alpha","expansion":"Alpha instruction.","conflicts":[],"metadata":{"z":1,"a":{"b":true}}},
+    {"id":"beta","version":"1.0.0","status":"active","tokens":["b","beta"],"description":"Beta","expansion":"Beta instruction.","conflicts":["gamma"]},
+    {"id":"gamma","version":"1.0.0","status":"active","tokens":["g","gamma"],"description":"Gamma","expansion":"Gamma instruction.","conflicts":[]},
+    {"id":"legacy","version":"1.0.0","status":"deprecated","tokens":["legacy"],"description":"Legacy","expansion":"Legacy instruction.","conflicts":[]},
+    {"id":"off","version":"1.0.0","status":"disabled","tokens":["off"],"description":"Off","expansion":"Disabled instruction.","conflicts":[]}
+  ]
+}

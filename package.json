@@ -1,0 +1,36 @@
+{
+  "name": "@nobodyworld/agent-prompt-bites",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "prompt-bites": "./dist/cli.js"
+  },
+  "files": [
+    "dist/",
+    "catalogs/",
+    "docs/CATALOG-FORMAT.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "node --test test/catalog.test.ts test/expand.test.ts test/cli.test.ts test/benchmark.test.mjs test/pack-metadata.test.mjs test/accept-evidence.test.mjs",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "validate": "npm run typecheck && npm test && npm run build",
+    "accept": "node scripts/accept.mjs",
+    "checkpoint": "npm run validate && npm run accept",
+    "bench:sample": "node scripts/measure-codex.mjs --cases benchmarks/cases.v1.json --catalog catalogs/default.json --manifest benchmarks/examples/manifest.synthetic.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "24.19.1",
+    "typescript": "5.9.3"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
