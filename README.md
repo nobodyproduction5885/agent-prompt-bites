@@ -12,6 +12,8 @@ Start with [`catalogs/default.json`](catalogs/default.json).
 
 Find the token `~cf` and compare it with the expansion for `connector-first`. Check an unknown token separately. See the [catalog guide](docs/CATALOG-FORMAT.md).
 
+The [read-only handoff example](examples/read-only-handoff.ts) checks the supplied catalog and commit ID, then records what a caller reports. It does not run commands or independently verify the caller’s observations.
+
 ## Scope and data
 
 Node 24 or later is required. Compare the sample catalog with the expansion tests before adding a custom token.
